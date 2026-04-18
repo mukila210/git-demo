@@ -1,1 +1,2 @@
-print("Hello")print("New feature added")
+print("Hello")
+print("New feature added")
